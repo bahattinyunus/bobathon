@@ -467,3 +467,7 @@ Takım arkadaşlarınızla birlikte çalışırken şu adımları izleyebilirsin
 ---
 
 *Bu kapsamlı dokümantasyon, **IBM Bob** ekosistemine ve CampusRoute kurumsal mimarisine tam uyumlu olarak hazırlanmıştır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
